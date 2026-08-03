@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!--=========================================
+    Meta Tags
+    ==========================================-->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=========================================
+    Title
+    ==========================================-->
+
+    <title>Shareek Nightes</title>
+
+    <!--=========================================
+    Favicon
+    ==========================================-->
+
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+
+    <!--=========================================
+    Google Fonts
+    ==========================================-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!--=========================================
+    Font Awesome
+    ==========================================-->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!--=========================================
+    Swiper CSS
+    ==========================================-->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!--=========================================
+    Main CSS
+    ==========================================-->
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <input type="checkbox" id="menu-toggle" class="cloth-menu-toggle-checkbox" hidden>
+
+
+    <!--=========================================
+Main Header Start
+==========================================-->
+
+    <header class="cloth-main-header">
+
+        <div class="cloth-container">
+
+            <a href="#" class="cloth-logo">
+
+                <div class="cloth-logo-brand">
+
+                    <div class="cloth-logo-text">
+
+                        <h1>SHAREEK</h1>
+
+                        <span>NIGHTES</span>
+
+                    </div>
+
+                    <svg class="cloth-logo-icon" width="72" height="72" viewBox="0 0 72 72"
+                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                        <defs>
+
+                            <mask id="crescent-mask">
+
+                                <rect width="72" height="72" fill="white" />
+
+                                <circle cx="44" cy="24" r="18" fill="black" />
+
+                            </mask>
+
+                        </defs>
+
+                        <circle cx="34" cy="34" r="22" fill="#C89A42" mask="url(#crescent-mask)" />
+
+                        <circle cx="53" cy="18" r="2.6" fill="#C89A42" />
+                        <circle cx="60" cy="27" r="1.9" fill="#C89A42" />
+                        <circle cx="47" cy="10" r="1.6" fill="#C89A42" />
+
+                    </svg>
+
+                </div>
+
+            </a>
+
+            <!-- Search Box -->
+
+            <form class="cloth-search-form">
+
+                <input type="text" placeholder="Search for products...">
+
+                <select>
+
+                    <option>All Categories</option>
+                    <option>Men Nightwear</option>
+                    <option>Women Nightwear</option>
+                    <option>Kids Nightwear</option>
+
+                </select>
+
+                <button type="submit">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </form>
+
+            <label for="menu-toggle" class="cloth-menu-toggle" aria-label="Open menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </label>
+
+        </div>
+
+    </header>
+
+    <!--=========================================
+Main Header End
+==========================================-->
+
+    <!--=========================================
+Navigation Start
+==========================================-->
+
+    <nav class="cloth-navbar">
+
+        <label for="menu-toggle" class="cloth-nav-overlay" aria-label="Close menu"></label>
+
+        <div class="cloth-container">
+
+            <label for="menu-toggle" class="cloth-menu-close" aria-label="Close menu">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </label>
+
+            <ul class="cloth-nav-menu">
+
+                <li>
+
+                    <a href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="about.html">
+
+                        About Us
+
+                    </a>
+
+                </li>
+
+                <!-- Products -->
+
+                <li class="cloth-dropdown cloth-active">
+
+                    <input type="checkbox" id="products-toggle" class="cloth-dropdown-toggle" hidden>
+
+                    <a href="#">
+
+                        Products
+
+                        <i class="fa-solid fa-angle-down"></i>
+
+                    </a>
+
+                    <label for="products-toggle" class="cloth-dropdown-toggle-btn" aria-label="Toggle Products menu">
+
+                        <i class="fa-solid fa-angle-down"></i>
+
+                    </label>
+
+                    <ul class="cloth-dropdown-menu">
+
+                        <li>
+
+                            <a href="retail-collection.html" class="cloth-active">
+
+                                Retail Collection
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="shop-category.html">
+
+                                Shop by Category
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </li>
+
+                <!-- Wholesale -->
+
+                <li class="cloth-dropdown">
+
+                    <input type="checkbox" id="wholesale-toggle" class="cloth-dropdown-toggle" hidden>
+
+                    <a href="#">
+
+                        Wholesale
+
+                        <i class="fa-solid fa-angle-down"></i>
+
+                    </a>
+
+                    <label for="wholesale-toggle" class="cloth-dropdown-toggle-btn" aria-label="Toggle Wholesale menu">
+
+                        <i class="fa-solid fa-angle-down"></i>
+
+                    </label>
+
+                    <ul class="cloth-dropdown-menu">
+
+                        <li>
+
+                            <a href="wholesale-collection.html">
+
+                                Wholesale Collection
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="wholesale-enquiry.html">
+
+                                Wholesale Enquiry
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </li>
+
+                <li>
+
+                    <a href="retail-store.html">
+
+                        Retail Store
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="new-arrivals.html">
+
+                        New Arrivals
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="contact.html">
+
+                        Contact Us
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+    <!--=========================================
+Navigation End
+==========================================-->
+
+
+
+    <!--=========================================
+Page Hero Start
+==========================================-->
+
+    <section class="cloth-page-hero">
+
+        <div class="cloth-page-hero-overlay"></div>
+
+        <div class="cloth-container">
+
+            <div class="cloth-page-hero-content">
+
+                <span class="cloth-sub-title">
+
+                    Retail Collection
+
+                </span>
+
+                <h1>
+
+                    For Everyday Comfort
+
+                </h1>
+
+                <div class="cloth-breadcrumb">
+
+                    <a href="index.html">
+
+                        Home
+
+                    </a>
+
+                    <span>/</span>
+
+                    <span>
+
+                        Products
+                    </span>
+
+                    <span>/</span>
+
+                    <span>
+
+                        Retail Collection
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--=========================================
+Page Hero End
+==========================================-->
+
+
+    <!--=========================================
+Retail Collection Start
+==========================================-->
+
+    <section class="cloth-retail-collection cloth-section">
+
+        <div class="cloth-container">
+
+            <div class="cloth-retail-wrapper">
+
+                <!-- Image -->
+
+                <div class="cloth-retail-image">
+
+                    <img src="images/collection.jpg" alt="Retail Collection">
+
+                </div>
+
+                <!-- Content -->
+
+                <div class="cloth-retail-content">
+
+                    <div class="cloth-section-heading cloth-section-heading-left">
+
+                        <span>Retail Collection</span>
+
+                        <h2>Discover Nightwear Designed For Everyday Comfort</h2>
+
+                    </div>
+
+                    <p>
+
+                        Explore our carefully curated retail collection featuring
+                        premium nightwear for men, women, and kids. Every design is
+                        created with soft fabrics, elegant styling, and exceptional
+                        comfort to make every moment of relaxation truly enjoyable.
+
+                    </p>
+
+                    <div class="cloth-retail-list">
+
+                        <div class="cloth-retail-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span>Premium Cotton Fabrics</span>
+
+                        </div>
+
+                        <div class="cloth-retail-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span>Stylish & Modern Designs</span>
+
+                        </div>
+
+                        <div class="cloth-retail-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span>Comfortable Everyday Wear</span>
+
+                        </div>
+
+                        <div class="cloth-retail-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span>Collections For Every Age</span>
+
+                        </div>
+
+                    </div>
+
+                    <a href="products.html" class="cloth-primary-btn">
+
+                        Shop Collection
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--=========================================
+Retail Collection End
+==========================================-->
+
+    <!--=========================================
+Shop By Category Start
+==========================================-->
+
+    <section class="cloth-shop-category cloth-section">
+
+        <div class="cloth-container">
+
+            <div class="cloth-section-heading">
+
+                <span>Shop By Category</span>
+
+                <h2>Find Your Perfect Nightwear Collection</h2>
+
+            </div>
+
+            <div class="cloth-category-wrapper">
+
+                <!-- Category 1 -->
+
+                <div class="cloth-category-box">
+
+                    <span class="cloth-category-count">
+
+                        120+ Products
+
+                    </span>
+
+                    <h3>Men's Collection</h3>
+
+                    <p>
+
+                        Comfortable cotton night suits and premium sleepwear
+                        designed for everyday relaxation.
+
+                    </p>
+
+                    <a href="#" class="cloth-category-btn">
+
+                        Explore Collection
+
+                        <i class="fa-solid fa-arrow-right-long"></i>
+
+                    </a>
+
+                </div>
+
+                <!-- Category 2 -->
+
+                <div class="cloth-category-box">
+
+                    <span class="cloth-category-count">
+
+                        180+ Products
+
+                    </span>
+
+                    <h3>Women's Collection</h3>
+
+                    <p>
+
+                        Elegant night dresses, pajama sets, and stylish
+                        sleepwear crafted with premium fabrics.
+
+                    </p>
+
+                    <a href="#" class="cloth-category-btn">
+
+                        Explore Collection
+
+                        <i class="fa-solid fa-arrow-right-long"></i>
+
+                    </a>
+
+                </div>
+
+                <!-- Category 3 -->
+
+                <div class="cloth-category-box">
+
+                    <span class="cloth-category-count">
+
+                        90+ Products
+
+                    </span>
+
+                    <h3>Kids' Collection</h3>
+
+                    <p>
+
+                        Soft, breathable, and colourful nightwear specially
+                        designed for growing children.
+
+                    </p>
+
+                    <a href="#" class="cloth-category-btn">
+
+                        Explore Collection
+
+                        <i class="fa-solid fa-arrow-right-long"></i>
+
+                    </a>
+
+                </div>
+
+                <!-- Category 4 -->
+
+                <div class="cloth-category-box">
+
+                    <span class="cloth-category-count">
+
+                        60+ Products
+
+                    </span>
+
+                    <h3>Family Collection</h3>
+
+                    <p>
+
+                        Matching family nightwear sets perfect for every
+                        special occasion and daily comfort.
+
+                    </p>
+
+                    <a href="#" class="cloth-category-btn">
+
+                        Explore Collection
+
+                        <i class="fa-solid fa-arrow-right-long"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--=========================================
+Shop By Category End
+==========================================-->
+
+
+    <!--=========================================
+Featured Collection Start
+==========================================-->
+
+    <section class="cloth-featured-collection cloth-section">
+
+        <div class="cloth-container">
+
+            <div class="cloth-featured-wrapper">
+
+                <!-- Content -->
+
+                <div class="cloth-featured-content">
+
+                    <div class="cloth-section-heading cloth-section-heading-left">
+
+                        <span>Featured Collection</span>
+
+                        <h2>Crafted For Comfort, Styled For Every Moment</h2>
+
+                    </div>
+
+                    <p>
+
+                        Discover our carefully selected featured collections,
+                        designed with premium fabrics, modern patterns, and
+                        exceptional comfort. Whether you're looking for everyday
+                        essentials or elegant nightwear, our retail collection
+                        offers something for everyone.
+
+                    </p>
+
+                    <div class="cloth-featured-list">
+
+                        <div class="cloth-featured-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span>Exclusive Seasonal Collections</span>
+
+                        </div>
+
+                        <div class="cloth-featured-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span>Premium Fabric Quality</span>
+
+                        </div>
+
+                        <div class="cloth-featured-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span>Comfortable Everyday Wear</span>
+
+                        </div>
+
+                        <div class="cloth-featured-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span>Elegant Designs For Every Family</span>
+
+                        </div>
+
+                    </div>
+
+                    <a href="#" class="cloth-primary-btn">
+
+                        Explore Collection
+
+                    </a>
+
+                </div>
+
+                <!-- Image -->
+
+                <div class="cloth-featured-image">
+
+                    <img src="images/featured-collection.jpg" alt="Featured Collection">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--=========================================
+Featured Collection End
+==========================================-->
+
+    <!--=========================================
+Customer Favorites Start
+==========================================-->
+
+    <section class="cloth-customer-favorites cloth-section">
+
+        <div class="cloth-container">
+
+            <div class="cloth-section-heading">
+
+                <span>Customer Favorites</span>
+
+                <h2>Discover Our Most Loved Collections</h2>
+
+            </div>
+
+            <div class="cloth-favorite-list">
+
+                <div class="cloth-favorite-card">
+
+                    <span class="cloth-favorite-tag">Best Seller</span>
+
+                    <h3>Casual Comfort Collection</h3>
+
+                    <p>
+
+                        Soft premium cotton nightwear designed for everyday
+                        relaxation with timeless comfort.
+
+                    </p>
+
+                    <a href="#">
+
+                        Explore Collection
+
+                        <i class="fa-solid fa-arrow-right-long"></i>
+
+                    </a>
+
+                </div>
+
+                <div class="cloth-favorite-card">
+
+                    <span class="cloth-favorite-tag">New Arrival</span>
+
+                    <h3>Elegant Sleepwear Collection</h3>
+
+                    <p>
+
+                        Stylish nightwear crafted with luxurious fabrics and
+                        modern designs for every season.
+
+                    </p>
+
+                    <a href="#">
+
+                        Explore Collection
+
+                        <i class="fa-solid fa-arrow-right-long"></i>
+
+                    </a>
+
+                </div>
+
+                <div class="cloth-favorite-card">
+
+                    <span class="cloth-favorite-tag">Trending</span>
+
+                    <h3>Family Matching Collection</h3>
+
+                    <p>
+
+                        Coordinated sleepwear sets created for memorable family
+                        moments and everyday comfort.
+
+                    </p>
+
+                    <a href="#">
+
+                        Explore Collection
+
+                        <i class="fa-solid fa-arrow-right-long"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--=========================================
+Shopping Experience Start
+==========================================-->
+
+    <section class="cloth-shopping-experience cloth-section">
+
+        <div class="cloth-container">
+
+            <div class="cloth-section-heading">
+
+                <span>Shopping Experience</span>
+
+                <h2>Everything You Need For A Seamless Shopping Journey</h2>
+
+            </div>
+
+            <div class="cloth-experience-wrapper">
+
+                <div class="cloth-experience-item">
+
+                    <h3>01</h3>
+
+                    <h4>Browse</h4>
+
+                    <p>
+
+                        Explore our latest collections with ease.
+
+                    </p>
+
+                </div>
+
+                <div class="cloth-experience-divider"></div>
+
+                <div class="cloth-experience-item">
+
+                    <h3>02</h3>
+
+                    <h4>Select</h4>
+
+                    <p>
+
+                        Choose styles, sizes, and colours you love.
+
+                    </p>
+
+                </div>
+
+                <div class="cloth-experience-divider"></div>
+
+                <div class="cloth-experience-item">
+
+                    <h3>03</h3>
+
+                    <h4>Purchase</h4>
+
+                    <p>
+
+                        Enjoy a simple and secure shopping experience.
+
+                    </p>
+
+                </div>
+
+                <div class="cloth-experience-divider"></div>
+
+                <div class="cloth-experience-item">
+
+                    <h3>04</h3>
+
+                    <h4>Enjoy</h4>
+
+                    <p>
+
+                        Experience premium comfort every day.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--=========================================
+Shopping Experience End
+==========================================-->
+
+    <!--=========================================
+Newsletter Start
+==========================================-->
+
+    <section class="cloth-newsletter">
+
+        <div class="cloth-container">
+
+            <div class="cloth-newsletter-wrapper">
+
+                <!-- Left -->
+
+                <div class="cloth-newsletter-left">
+
+                    <h3>Wholesale Enquiry</h3>
+
+                    <p>Get best deals for bulk orders</p>
+
+                    <a href="#" class="cloth-enquiry-btn">
+
+                        Enquire Now
+
+                    </a>
+
+                </div>
+
+                <!-- Center -->
+
+                <div class="cloth-newsletter-center">
+
+                    <h3>Subscribe To Our Newsletter</h3>
+
+                    <p>Get updates on new arrivals and exclusive offers</p>
+
+                    <form>
+
+                        <input type="email" placeholder="Enter your email address">
+
+                        <button>
+
+                            Subscribe
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <!-- Right -->
+
+                <div class="cloth-newsletter-right">
+
+                    <div class="cloth-info-box">
+
+                        <i class="fa-regular fa-star"></i>
+
+                        <h4>Premium Quality</h4>
+
+                        <span>Products</span>
+
+                    </div>
+
+                    <div class="cloth-info-box">
+
+                        <i class="fa-regular fa-credit-card"></i>
+
+                        <h4>Secure Payment</h4>
+
+                        <span>Options</span>
+
+                    </div>
+
+                    <div class="cloth-info-box">
+
+                        <i class="fa-solid fa-rotate"></i>
+
+                        <h4>Easy Return</h4>
+
+                        <span>Policy</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--=========================================
+Newsletter End
+==========================================-->
+
+    <!--=========================================
+Footer Start
+==========================================-->
+
+    <footer class="cloth-footer">
+
+        <div class="cloth-container">
+
+            <div class="cloth-footer-wrapper">
+
+                <!--=================================
+            Footer About
+            ==================================-->
+
+                <div class="cloth-footer-about">
+
+                    <a href="#" class="cloth-footer-logo">
+
+                        <div class="cloth-footer-logo-brand">
+
+                            <div class="cloth-footer-logo-text">
+
+                                <h1>SHAREEK</h1>
+
+                                <span>NIGHTES</span>
+
+                            </div>
+
+                            <svg class="cloth-footer-logo-icon" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg"
+                                aria-hidden="true">
+
+                                <defs>
+
+                                    <mask id="footer-crescent-mask">
+
+                                        <rect width="72" height="72" fill="white" />
+
+                                        <circle cx="44" cy="24" r="18" fill="black" />
+
+                                    </mask>
+
+                                </defs>
+
+                                <circle cx="34" cy="34" r="22" fill="#C89A42" mask="url(#footer-crescent-mask)" />
+
+                                <circle cx="53" cy="18" r="2.6" fill="#C89A42" />
+                                <circle cx="60" cy="27" r="1.9" fill="#C89A42" />
+                                <circle cx="47" cy="10" r="1.6" fill="#C89A42" />
+
+                            </svg>
+
+                        </div>
+
+                    </a>
+                    <p>
+                        Shareek Nightes offers premium quality nightwear for the whole family.
+                        Wholesale & Retail - Quality you can trust, comfort you can feel.
+                    </p>
+
+                    <div class="cloth-footer-social">
+
+                        <a href="#">
+
+                            <i class="fa-brands fa-facebook-f"></i>
+
+                        </a>
+
+                        <a href="#">
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                        </a>
+
+                        <a href="#">
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!--=================================
+            Quick Links
+            ==================================-->
+
+                <div class="cloth-footer-links">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+
+                        <li><a href="#">Home</a></li>
+
+                        <li><a href="#">About Us</a></li>
+
+                        <li><a href="#">Products</a></li>
+
+                        <li><a href="#">Wholesale</a></li>
+
+                        <li><a href="#">Retail Store</a></li>
+
+                        <li><a href="#">Contact Us</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!--=================================
+            Customer Service
+            ==================================-->
+
+                <div class="cloth-footer-links">
+
+                    <h3>Customer Service</h3>
+
+                    <ul>
+
+                        <li><a href="#">Track Order</a></li>
+
+                        <li><a href="#">Shipping Policy</a></li>
+
+                        <li><a href="#">Return & Refund Policy</a></li>
+
+                        <li><a href="#">Terms & Conditions</a></li>
+
+                        <li><a href="#">Privacy Policy</a></li>
+
+                        <li><a href="#">FAQ</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!--=================================
+            Contact
+            ==================================-->
+
+                <div class="cloth-footer-contact">
+
+                    <h3>Contact Us</h3>
+
+                    <ul>
+
+                        <li>
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            <span>+91 98765 43210</span>
+
+                        </li>
+
+                        <li>
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <span>info@shareeknightes.com</span>
+
+                        </li>
+
+                        <li>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <span>
+
+                                123, Textile Market,
+
+                                Tirupur,
+
+                                Tamil Nadu - 641601
+
+                            </span>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!--=================================
+            Payments
+            ==================================-->
+
+                <div class="cloth-footer-payment">
+
+                    <h3>We Accept</h3>
+
+                    <div class="payment-methods">
+
+                        <img src="images/visa.png" alt="Visa">
+
+                        <img src="images/mastercard.png" alt="Mastercard">
+
+                        <img src="images/rupay.png" alt="RuPay">
+
+                        <img src="images/upi.png" alt="UPI">
+
+                        <img src="images/paytm.png" alt="Paytm">
+
+                        <img src="images/gpay.png" alt="Google Pay">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!--=================================
+    Copyright
+    ==================================-->
+
+        <div class="cloth-footer-bottom">
+
+            <div class="cloth-container">
+
+                <p>
+
+                    © 2024 Shareek Nightes. All Rights Reserved.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!--=========================================
+Footer End
+==========================================-->
+
+    <!--=========================================
+    Swiper JS
+    ==========================================-->
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!--=========================================
+    Main JS
+    ==========================================-->
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
